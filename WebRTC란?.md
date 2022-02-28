@@ -1,4 +1,4 @@
-### WebRTC(Web Reaal-Time Communication)
+### WebRTC(Web Ral-Time Communication)
 
 웹 애플리케이션과 사이트가 중간자 없이, 브라우저 간에 오디오나 영상 미디어를 스트림하고, 임의의 데이터도 교환할 수 있도록 하는 기술.
 
