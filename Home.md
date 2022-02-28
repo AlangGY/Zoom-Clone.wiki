@@ -1,1 +1,1 @@
-Welcome to the Zoom-Clone wiki!
+## 프로젝트 지식 저장소 입니다.
